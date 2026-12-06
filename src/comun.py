@@ -16,5 +16,4 @@ def caudal():
 def guardar(nombre, texto):
     os.makedirs(RES, exist_ok=True)
     open(os.path.join(RES, nombre), "w", encoding="utf-8").write(texto)
-    print(texto)
     
